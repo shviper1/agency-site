@@ -87,7 +87,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/infinity-agency.git
+git clone https://github.com/shviper1/agency-site.git
 cd infinity-agency
 
 # Install PHP dependencies
@@ -320,8 +320,8 @@ This project is open-sourced software licensed under the [MIT license](LICENSE).
 ## 📞 Support
 
 - **Documentation**: [Link to docs]
-- **Issues**: [GitHub Issues](https://github.com/yourusername/infinity-agency/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/infinity-agency/discussions)
+- **Issues**: [GitHub Issues](https://github.com/shviper1/agency-site/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/shviper1/agency-site/discussions)
 - **Email**: support@infinity.com
 
 ---
@@ -343,9 +343,9 @@ This project is open-sourced software licensed under the [MIT license](LICENSE).
 
 <div align="center">
 
-**Made with ❤️ by Infinity Developers**
+**Made with ❤️ by Sajjad Hasan Riyad**
 
-[Website](https://infinity.com) • [Twitter](https://twitter.com/infinity) • [LinkedIn](https://linkedin.com/company/infinity)
+[Website](https://facebook.com/shviper1) • [Twitter](https://twitter.com/infinity) • [LinkedIn](https://linkedin.com/company/infinity)
 
 ⭐ Star us on GitHub — it helps!
 
