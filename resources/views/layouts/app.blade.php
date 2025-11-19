@@ -5,7 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'Infinity') }}</title>
+    <title>{{ setting('site_name', config('app.name', 'Infinity')) }}</title>
+    
+    @if(setting('favicon'))
+    <link rel="icon" type="image/x-icon" href="{{ asset_setting('favicon') }}">
+    @endif
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="{{ setting('meta_description', 'Premium web development and digital solutions') }}">
+    <meta name="keywords" content="{{ setting('meta_keywords', 'web development, agency, software') }}">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -93,12 +101,16 @@
                 <div class="flex justify-between h-20 items-center">
                     <div class="flex items-center">
                         <a href="{{ route('home') }}" class="flex items-center gap-3 group">
-                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary-500/20 group-hover:shadow-primary-500/40 transition-all duration-300">
-                                I
-                            </div>
-                            <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400">
-                                Infinity
-                            </span>
+                            @if(setting('logo'))
+                                <img src="{{ asset_setting('logo') }}" alt="{{ setting('agency_name', 'Infinity') }}" class="h-10 object-contain">
+                            @else
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary-500/20 group-hover:shadow-primary-500/40 transition-all duration-300">
+                                    {{ substr(setting('agency_name', 'I'), 0, 1) }}
+                                </div>
+                                <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400">
+                                    {{ setting('agency_name', 'Infinity') }}
+                                </span>
+                            @endif
                         </a>
                     </div>
 
@@ -161,49 +173,69 @@
                 <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                     <div class="col-span-1 md:col-span-2">
                         <a href="{{ route('home') }}" class="flex items-center gap-3 mb-6">
-                            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-500 to-purple-600 flex items-center justify-center text-white font-bold shadow-md">
-                                I
-                            </div>
-                            <span class="text-xl font-bold text-white">Infinity</span>
+                            @if(setting('logo'))
+                                <img src="{{ asset_setting('logo') }}" alt="{{ setting('agency_name', 'Infinity') }}" class="h-8 object-contain">
+                            @else
+                                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-500 to-purple-600 flex items-center justify-center text-white font-bold shadow-md">
+                                    {{ substr(setting('agency_name', 'I'), 0, 1) }}
+                                </div>
+                                <span class="text-xl font-bold text-white">{{ setting('agency_name', 'Infinity') }}</span>
+                            @endif
                         </a>
                         <p class="text-gray-400 mb-6 max-w-md leading-relaxed">
-                            Crafting exceptional digital experiences with cutting-edge technology. We help forward-thinking companies build the future.
+                            {{ setting('site_description', 'Crafting exceptional digital experiences with cutting-edge technology.') }}
                         </p>
                         <div class="flex space-x-4">
-                            @foreach(['twitter', 'github', 'linkedin', 'dribbble'] as $social)
-                                <a href="#" class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-300">
-                                    <i class="fa-brands fa-{{ $social }}"></i>
+                            @if(setting('facebook_url'))
+                                <a href="{{ setting('facebook_url') }}" target="_blank" class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-300">
+                                    <i class="fa-brands fa-facebook"></i>
                                 </a>
-                            @endforeach
+                            @endif
+                            @if(setting('twitter_url'))
+                                <a href="{{ setting('twitter_url') }}" target="_blank" class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-300">
+                                    <i class="fa-brands fa-twitter"></i>
+                                </a>
+                            @endif
+                            @if(setting('linkedin_url'))
+                                <a href="{{ setting('linkedin_url') }}" target="_blank" class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-300">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                            @endif
+                            @if(setting('instagram_url'))
+                                <a href="{{ setting('instagram_url') }}" target="_blank" class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-300">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            @endif
                         </div>
                     </div>
                     <div>
-                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-6">Services</h4>
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-6">Quick Links</h4>
                         <ul class="space-y-4">
-                            <li><a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">Web Development</a></li>
-                            <li><a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">Mobile Apps</a></li>
-                            <li><a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">Cloud Solutions</a></li>
-                            <li><a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">UI/UX Design</a></li>
+                            <li><a href="{{ route('services') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Services</a></li>
+                            <li><a href="{{ route('products') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Products</a></li>
+                            <li><a href="{{ route('portfolio') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Portfolio</a></li>
+                            <li><a href="{{ route('blog.index') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Blog</a></li>
                         </ul>
                     </div>
                     <div>
-                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-6">Company</h4>
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-6">Contact</h4>
                         <ul class="space-y-4">
-                            <li><a href="{{ route('about') }}" class="text-gray-400 hover:text-primary-400 transition-colors">About Us</a></li>
-                            <li><a href="{{ route('portfolio') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Portfolio</a></li>
-                            <li><a href="{{ route('blog.index') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Blog</a></li>
-                            <li><a href="{{ route('contact') }}" class="text-gray-400 hover:text-primary-400 transition-colors">Contact</a></li>
+                            @if(setting('contact_email'))
+                                <li class="text-gray-400">{{ setting('contact_email') }}</li>
+                            @endif
+                            @if(setting('contact_phone'))
+                                <li class="text-gray-400">{{ setting('contact_phone') }}</li>
+                            @endif
+                            @if(setting('contact_address'))
+                                <li class="text-gray-400 text-sm">{{ setting('contact_address') }}</li>
+                            @endif
                         </ul>
                     </div>
                 </div>
-                <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="border-t border-gray-800 pt-8 text-center">
                     <p class="text-gray-500 text-sm">
-                        &copy; {{ date('Y') }} {{ config('app.name') }}. All rights reserved.
+                        {{ setting('footer_text', '© 2025 Infinity Developers. All rights reserved.') }}
                     </p>
-                    <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="text-gray-500 hover:text-gray-400 text-sm">Privacy Policy</a>
-                        <a href="#" class="text-gray-500 hover:text-gray-400 text-sm">Terms of Service</a>
-                    </div>
                 </div>
             </div>
         </footer>

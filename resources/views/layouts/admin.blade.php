@@ -90,8 +90,8 @@
                 </a>
             </div>
 
-            <!-- Nav -->
-            <nav class="mt-8 px-4 space-y-2">
+            <!-- Nav - Scrollable -->
+            <nav class="mt-8 px-4 space-y-2 overflow-y-auto flex-1 pb-32" style="max-height: calc(100vh - 200px);">
                 <p class="px-4 text-xs font-semibold text-gray-500 uppercase tracking-wider mb-4">Menu</p>
                 
                 <a href="{{ route('admin.dashboard') }}" 
@@ -178,6 +178,14 @@
                         <i class="fa-solid fa-gear"></i>
                     </div>
                     <span class="font-medium">Settings</span>
+                </a>
+
+                <a href="{{ route('admin.branding.index') }}" 
+                   class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 group {{ request()->routeIs('admin.branding.*') ? 'bg-primary-600/10 text-primary-500' : 'text-gray-400 hover:bg-gray-800 hover:text-white' }}">
+                    <div class="w-8 h-8 rounded-lg flex items-center justify-center mr-3 {{ request()->routeIs('admin.branding.*') ? 'bg-primary-500 text-white shadow-lg shadow-primary-500/30' : 'bg-gray-800 text-gray-500 group-hover:bg-gray-700 group-hover:text-white' }} transition-all">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <span class="font-medium">Branding</span>
                 </a>
             </nav>
             

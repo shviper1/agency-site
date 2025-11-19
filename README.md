@@ -1,59 +1,352 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🚀 Infinity Developers - Premium Agency Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<div align="center">
 
-## About Laravel
+![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**A modern, feature-rich agency management system with a stunning dark UI**
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[Features](#-features) • [Installation](#-installation) • [Demo](#-demo) • [Documentation](#-documentation) • [Contributing](#-contributing)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 📸 Screenshots
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Public Website
+- **Premium Dark Theme** with glassmorphism effects
+- **Responsive Design** for all devices
+- **Dynamic Branding** from admin settings
+- **SEO Optimized** with meta tags
 
-## Laravel Sponsors
+### Admin Dashboard
+- **Modern Dark UI** with smooth animations
+- **Complete Content Management** for all sections
+- **Branding Customization** (logo, colors, favicon)
+- **Real-time Statistics** and analytics
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## ✨ Features
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 🎨 **Public Website**
+- ✅ **Modern Dark Theme** - Premium glassmorphism design
+- ✅ **Dynamic Branding** - Logo, colors, and content from admin
+- ✅ **Portfolio Showcase** - Beautiful project galleries with detail pages
+- ✅ **Blog System** - Full-featured blog with categories and tags
+- ✅ **Product Catalog** - Showcase your products and services
+- ✅ **Contact Form** - Integrated contact management
+- ✅ **SEO Optimized** - Meta tags, structured data
+- ✅ **Responsive Design** - Mobile-first approach
 
-## Contributing
+### 🛠️ **Admin Dashboard**
+- ✅ **Content Management**
+  - Blog Posts (with categories & tags)
+  - Products & Services
+  - Portfolio Projects
+  - Testimonials
+  - Messages/Inquiries
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- ✅ **Branding & Settings**
+  - Logo & Favicon Upload
+  - Color Scheme Customization
+  - Agency Information
+  - Contact Details
+  - Social Media Links
+  - SEO Configuration
 
-## Code of Conduct
+- ✅ **User Management**
+  - Role-based access (Admin/User)
+  - Secure authentication
+  - Profile management
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 🎯 **Advanced Features**
+- 📊 **Dashboard Analytics** - Real-time statistics
+- 🔍 **Search & Filter** - Advanced content filtering
+- 📱 **Mobile Responsive** - Works on all devices
+- ⚡ **Performance Optimized** - Cached settings, lazy loading
+- 🎨 **Customizable UI** - Change colors, logo, and branding
+- 📧 **Email Notifications** - Contact form submissions
+- 🔒 **Secure** - CSRF protection, input validation
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🚀 Installation
 
-## License
+### Prerequisites
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL/MariaDB
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/infinity-agency.git
+cd infinity-agency
+
+# Install PHP dependencies
+composer install
+
+# Install JavaScript dependencies
+npm install
+
+# Copy environment file
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+
+# Configure your database in .env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=agency
+DB_USERNAME=root
+DB_PASSWORD=
+
+# Run migrations and seed demo data
+php artisan migrate:fresh --seed
+
+# Create storage link
+php artisan storage:link
+
+# Build assets
+npm run build
+
+# Start development server
+php artisan serve
+```
+
+Visit `http://localhost:8000` to see your site!
+
+### Admin Access
+- **URL**: `http://localhost:8000/admin/dashboard`
+- **Email**: `admin@infinity.com`
+- **Password**: `password`
+
+---
+
+## 📦 What's Included
+
+### Database Schema
+- ✅ Users (with roles)
+- ✅ Blog Posts (with categories & tags)
+- ✅ Products
+- ✅ Services
+- ✅ Portfolio Projects
+- ✅ Testimonials
+- ✅ Messages/Contact Forms
+- ✅ Site Settings
+- ✅ Categories & Tags
+
+### Pre-seeded Demo Data
+- 1 Admin User
+- 4 Categories
+- 7 Tags
+- 4 Services
+- 3 Products
+- 3 Portfolio Projects
+- 3 Testimonials
+- 2 Blog Posts
+- Complete Site Settings
+
+---
+
+## 🎨 Customization
+
+### Branding
+1. Login to admin dashboard
+2. Navigate to **System → Branding**
+3. Upload your logo and favicon
+4. Set your agency name and tagline
+5. Choose your brand colors
+6. Save changes - updates appear instantly!
+
+### Site Settings
+1. Go to **System → Settings**
+2. Update contact information
+3. Add social media links
+4. Configure SEO meta tags
+5. Customize footer text
+
+### Content Management
+- **Blog**: Create posts with categories and tags
+- **Portfolio**: Add projects with images and details
+- **Products**: Showcase your offerings
+- **Services**: List your services
+- **Testimonials**: Display client feedback
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+- **Laravel 12** - PHP Framework
+- **MySQL** - Database
+- **Laravel Breeze** - Authentication
+
+### Frontend
+- **Tailwind CSS** - Utility-first CSS
+- **Alpine.js** - Lightweight JavaScript
+- **Font Awesome** - Icons
+- **Vite** - Build tool
+
+### Design
+- **Glassmorphism** - Modern UI effects
+- **Dark Theme** - Premium dark mode
+- **Responsive** - Mobile-first design
+- **Animations** - Smooth transitions
+
+---
+
+## 📚 Documentation
+
+### Helper Functions
+
+```php
+// Get any site setting
+$siteName = setting('site_name', 'Default Name');
+
+// Get file/image settings with full URL
+$logoUrl = asset_setting('logo');
+$faviconUrl = asset_setting('favicon');
+```
+
+### Routes
+
+#### Public Routes
+- `/` - Home page
+- `/about` - About page
+- `/services` - Services listing
+- `/products` - Products catalog
+- `/portfolio` - Portfolio gallery
+- `/portfolio/{slug}` - Portfolio detail
+- `/blog` - Blog listing
+- `/blog/{slug}` - Blog post detail
+- `/contact` - Contact form
+
+#### Admin Routes
+- `/admin/dashboard` - Dashboard
+- `/admin/posts` - Blog management
+- `/admin/products` - Product management
+- `/admin/services` - Service management
+- `/admin/portfolios` - Portfolio management
+- `/admin/testimonials` - Testimonial management
+- `/admin/categories` - Category management
+- `/admin/tags` - Tag management
+- `/admin/messages` - Contact messages
+- `/admin/settings` - Site settings
+- `/admin/branding` - Branding customization
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions! Here's how you can help:
+
+### Getting Started
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+### Contribution Guidelines
+- Follow PSR-12 coding standards
+- Write clear commit messages
+- Add tests for new features
+- Update documentation as needed
+- Ensure all tests pass before submitting PR
+
+### Areas for Contribution
+- 🐛 Bug fixes
+- ✨ New features
+- 📝 Documentation improvements
+- 🎨 UI/UX enhancements
+- ⚡ Performance optimizations
+- 🌍 Translations/i18n
+
+---
+
+## 🔧 Development
+
+### Running Tests
+```bash
+php artisan test
+```
+
+### Code Style
+```bash
+# Fix code style
+./vendor/bin/pint
+```
+
+### Clear Cache
+```bash
+php artisan cache:clear
+php artisan config:clear
+php artisan view:clear
+```
+
+### Optimize Application
+```bash
+php artisan optimize
+```
+
+---
+
+## 📝 License
+
+This project is open-sourced software licensed under the [MIT license](LICENSE).
+
+---
+
+## 🙏 Acknowledgments
+
+- Laravel Framework
+- Tailwind CSS
+- Font Awesome
+- Alpine.js
+- All contributors and supporters
+
+---
+
+## 📞 Support
+
+- **Documentation**: [Link to docs]
+- **Issues**: [GitHub Issues](https://github.com/yourusername/infinity-agency/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/yourusername/infinity-agency/discussions)
+- **Email**: support@infinity.com
+
+---
+
+## 🗺️ Roadmap
+
+### Version 2.0 (Planned)
+- [ ] Multi-language support
+- [ ] Advanced analytics dashboard
+- [ ] Email marketing integration
+- [ ] Client portal
+- [ ] Invoice & payment management
+- [ ] Team member management
+- [ ] Project management tools
+- [ ] REST API
+- [ ] Mobile app
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Infinity Developers**
+
+[Website](https://infinity.com) • [Twitter](https://twitter.com/infinity) • [LinkedIn](https://linkedin.com/company/infinity)
+
+⭐ Star us on GitHub — it helps!
+
+</div>

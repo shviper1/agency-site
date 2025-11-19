@@ -94,33 +94,34 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 @foreach($featuredProducts as $product)
-                    <div class="group glass-panel rounded-2xl overflow-hidden hover:border-primary-500/30 transition-all duration-300">
+                    <a href="{{ route('products.show', $product->slug) }}" class="group glass-panel rounded-2xl overflow-hidden hover:border-primary-500/30 transition-all duration-300">
                         <div class="relative h-64 overflow-hidden">
                             @if($product->image)
-                                <img class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}">
+                                <img class="w-full h-full object-contain p-6 transform group-hover:scale-110 transition-transform duration-700" src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}">
                             @else
                                 <div class="w-full h-full bg-dark-800 flex items-center justify-center">
-                                    <i class="fa-solid fa-image text-4xl text-gray-700"></i>
+                                    <i class="fa-solid fa-box text-4xl text-gray-700"></i>
                                 </div>
                             @endif
                             <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
-                            <div class="absolute top-4 right-4">
-                                <span class="px-3 py-1 rounded-full bg-dark-900/80 backdrop-blur border border-gray-700 text-xs font-bold text-white">
-                                    {{ $product->pricing }}
-                                </span>
-                            </div>
+                            @if($product->pricing)
+                                <div class="absolute top-4 right-4">
+                                    <span class="px-4 py-2 rounded-full bg-gradient-to-r from-primary-600 to-purple-600 backdrop-blur text-xs font-bold text-white shadow-lg">
+                                        {{ $product->pricing }}
+                                    </span>
+                                </div>
+                            @endif
                         </div>
                         <div class="p-6">
                             <h3 class="text-xl font-bold text-white mb-2 group-hover:text-primary-400 transition-colors">{{ $product->name }}</h3>
                             <p class="text-gray-400 text-sm mb-6 line-clamp-2">{{ $product->overview }}</p>
                             <div class="flex items-center justify-between">
-                                <a href="#" class="text-sm font-medium text-white hover:underline">View Details</a>
-                                <button class="w-10 h-10 rounded-full bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all">
-                                    <i class="fa-solid fa-arrow-right"></i>
-                                </button>
+                                <span class="text-sm font-medium text-primary-400 hover:text-primary-300 flex items-center">
+                                    View Details <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                                </span>
                             </div>
                         </div>
-                    </div>
+                    </a>
                 @endforeach
             </div>
         </div>
